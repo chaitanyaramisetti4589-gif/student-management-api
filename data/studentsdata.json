@@ -1,0 +1,26 @@
+[
+  {
+    "id": 4,
+    "name": "chiranjeevi",
+    "age": 60,
+    "course": "Cinema"
+  },
+  {
+    "id": 5,
+    "name": "Ram",
+    "age": 18,
+    "course": "B.Tech"
+  },
+  {
+    "id": 7,
+    "name": "Ramki",
+    "age": 34,
+    "course": "FOOD"
+  },
+  {
+    "id": 8,
+    "name": "Ramesh",
+    "age": 45,
+    "course": "Management"
+  }
+]
